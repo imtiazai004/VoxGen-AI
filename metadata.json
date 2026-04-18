@@ -1,0 +1,6 @@
+{
+  "name": "VoxGen: Neural TTS",
+  "description": "A high-quality text-to-speech application powered by Gemini AI, featuring multiple voices and natural prosody.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
